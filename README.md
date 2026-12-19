@@ -1,6 +1,6 @@
 # Store rewards and delivery calculator
 
-[![Build and tests](https://github.com/Naveenmengani/shop-project/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Naveenmengani/shop-project/actions/workflows/checks.yml)
+[![Build and tests](https://github.com/Naveenmengani/store-rewards-delivery-calculator/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Naveenmengani/store-rewards-delivery-calculator/actions/workflows/checks.yml)
 
 A Java console exercise in implementing two interfaces with one customer record.
 Enter a name, phone, street, bill amount and distance in whole kilometres.
@@ -35,4 +35,4 @@ java -cp out UserInterface
 
 ## Verified builds
 
-GitHub Actions compiles the application and runs the [checks](test/Checks.java). Run the extracted JAR with `java -jar store-rewards.jar` on Java 21. Open the [latest successful main run](https://github.com/Naveenmengani/shop-project/actions/workflows/checks.yml?query=branch%3Amain+is%3Asuccess) while signed in to GitHub. Build downloads expire after seven days.
+GitHub Actions compiles the application and runs the [checks](test/Checks.java). Run the extracted JAR with `java -jar store-rewards.jar` on Java 21. Open the [latest successful main run](https://github.com/Naveenmengani/store-rewards-delivery-calculator/actions/workflows/checks.yml?query=branch%3Amain+is%3Asuccess) while signed in to GitHub. Build downloads expire after seven days.
